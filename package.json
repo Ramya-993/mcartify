@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@codesandbox/sandpack-react": "^2.20.0",
+    "@codesandbox/sandpack-themes": "^2.0.21"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
